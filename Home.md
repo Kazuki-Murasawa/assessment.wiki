@@ -1,1 +1,9 @@
-Welcome to the assessment wiki!
+# wikiの練習
+### 使い方
+診断ボタンを押す
+
+### 制約事項
+chromeでしか動作しません
+
+### 診断結果
+[こちら](Results)
